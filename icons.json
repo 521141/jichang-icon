@@ -1,0 +1,10 @@
+{
+  "name": "icons",
+  "description": "适用于Sub-Store的机场图标库",
+  "icons": [
+    {
+      "name": "YFJC",
+      "url": "https://git.xueba520.top/xueba/jichang-icon/raw/branch/master/yfjc.ico"
+    }
+  ]
+}
